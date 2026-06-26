@@ -1,0 +1,8 @@
+allowBuilds:
+  '@modelcontextprotocol/ext-apps': true
+  '@scarf/scarf': true
+  core-js: true
+  esbuild: true
+  protobufjs: true
+overrides:
+  lodash: ">=4.18.0"
